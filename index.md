@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a mechanical engineering student who likes working on cars, machining, and custom keyboards. On Cornell Baja, I contribute to the custom Continuous Variable Transmission by designing the secondary clutch using Solidworks, ANSYS, and more. I am looking for a summer 2027 internship where I can get involved with cool projects that involve engineering problems I've never seen before.
